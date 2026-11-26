@@ -1,4 +1,5 @@
 import os
+import json
 import sqlite3
 from contextlib import closing
 from pathlib import Path
@@ -12,6 +13,7 @@ ROOT = Path(__file__).resolve().parent
 BASE = os.getenv("PUBLIC_URL", "http://127.0.0.1:8000").rstrip("/")
 DB = ROOT / "catalog.sqlite"
 STATS = ("hp", "attack", "defense", "special-attack", "special-defense", "speed")
+CHART = json.loads((ROOT / "elements.json").read_text(encoding="utf8"))
 app = FastAPI(title="Atlas de criaturas", docs_url=None, redoc_url=None, openapi_url=None)
 app.add_middleware(GZipMiddleware, minimum_size=768)
 
@@ -75,6 +77,11 @@ def creature(key:str):
     sprites = {side+suffix:assets+f"sprites/{variant}{side}/{i}.png" for side in ("front","back") for suffix,variant in (("_default",""),("_shiny","shiny/"))}
     sprites["other"] = {"official-artwork":{"front_default":assets+f"artwork/{i}.webp","front_shiny":assets+f"artwork/shiny/{i}.webp"}}
     return {"id":i,"name":row["name"],"description":row["description"],"sprites":sprites,
+            "height":3 + i % 19,"weight":12 + 7 * (i % 49),
+            "base_experience":48 + (i-1)%3*45,"capture_rate":180 - (i-1)%3*45,
+            "region":{"name":"jardines-de-luma"},"generation":{"name":"primer-brote"},
+            "abilities":[{"slot":1,"ability":{"name":"pulso-de-"+types[0]["name"]}}],
+            "moves":[{"move":{"name":"eco-de-"+t["name"]}} for t in types],
             "cries":{"latest":assets+f"cries/{i}.ogg","legacy":None},
             "types":[{"slot":t["slot"],"type":ref("type",t)} for t in types],
             "stats":[{"base_stat":40+(i*(j+3)+17*j)%61,"stat":{"name":s,"url":f"{BASE}/api/v2/stat/{j+1}/"}} for j,s in enumerate(STATS)]}
@@ -92,7 +99,13 @@ def stat(i:int):
 def element(key:str):
     row = lookup("element",key)
     members = query("SELECT creature.id,name,slot FROM affinity JOIN creature ON creature.id=affinity.id WHERE element=? ORDER BY slot,creature.id",row["id"])
-    return {**row,"creatures":[{"slot":r["slot"],"creature":ref("creature",r)} for r in members]}
+    rules = CHART.get(row["name"], {})
+    elements = query("SELECT * FROM element ORDER BY id")
+    relations = {}
+    for rule, label in (("double","double"),("half","half"),("zero","no")):
+        relations[label+"_damage_to"] = [ref("type", e) for e in elements if e["name"] in rules.get(rule, [])]
+        relations[label+"_damage_from"] = [ref("type", e) for e in elements if row["name"] in CHART.get(e["name"], {}).get(rule, [])]
+    return {**row,"damage_relations":relations,"creatures":[{"slot":r["slot"],"creature":ref("creature",r)} for r in members]}
 
 
 @app.get("/api/v2/species/{key}")

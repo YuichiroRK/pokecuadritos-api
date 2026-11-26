@@ -1,6 +1,7 @@
 *
 !Dockerfile
 !main.py
+!elements.json
 !requirements.txt
 !catalog.sqlite
 !assets/

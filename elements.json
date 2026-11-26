@@ -1,0 +1,78 @@
+{
+  "fire": {
+    "double": [
+      "grass",
+      "bug",
+      "ice",
+      "steel"
+    ],
+    "half": [
+      "water",
+      "rock"
+    ]
+  },
+  "water": {
+    "double": [
+      "fire",
+      "ground",
+      "rock"
+    ],
+    "half": [
+      "grass"
+    ]
+  },
+  "grass": {
+    "double": [
+      "water",
+      "ground",
+      "rock"
+    ],
+    "half": [
+      "fire"
+    ]
+  },
+  "electric": {
+    "double": [
+      "water",
+      "flying"
+    ],
+    "zero": [
+      "ground"
+    ]
+  },
+  "ice": {
+    "double": [
+      "grass",
+      "ground",
+      "flying",
+      "dragon"
+    ]
+  },
+  "fighting": {
+    "double": [
+      "normal",
+      "ice",
+      "rock",
+      "steel",
+      "dark"
+    ]
+  },
+  "psychic": {
+    "double": [
+      "fighting",
+      "poison"
+    ]
+  },
+  "dragon": {
+    "double": [
+      "dragon"
+    ]
+  },
+  "fairy": {
+    "double": [
+      "fighting",
+      "dragon",
+      "dark"
+    ]
+  }
+}
