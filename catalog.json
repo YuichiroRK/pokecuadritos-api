@@ -1,0 +1,1694 @@
+[
+  {
+    "id": 1,
+    "name": "albebris",
+    "types": [
+      "normal"
+    ],
+    "family": 1,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 2 pulsos."
+  },
+  {
+    "id": 2,
+    "name": "albecair",
+    "types": [
+      "normal",
+      "fighting"
+    ],
+    "family": 1,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 3 pulsos."
+  },
+  {
+    "id": 3,
+    "name": "albedal",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "family": 1,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 4 pulsos."
+  },
+  {
+    "id": 4,
+    "name": "albeemun",
+    "types": [
+      "normal",
+      "poison"
+    ],
+    "family": 2,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 5 pulsos."
+  },
+  {
+    "id": 5,
+    "name": "albefiri",
+    "types": [
+      "normal",
+      "ground"
+    ],
+    "family": 2,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 6 pulsos."
+  },
+  {
+    "id": 6,
+    "name": "albegalo",
+    "types": [
+      "normal",
+      "rock"
+    ],
+    "family": 2,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 7 pulsos."
+  },
+  {
+    "id": 7,
+    "name": "albeheth",
+    "types": [
+      "normal",
+      "bug"
+    ],
+    "family": 3,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 8 pulsos."
+  },
+  {
+    "id": 8,
+    "name": "albeilun",
+    "types": [
+      "normal",
+      "ghost"
+    ],
+    "family": 3,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 9 pulsos."
+  },
+  {
+    "id": 9,
+    "name": "albejavi",
+    "types": [
+      "normal",
+      "steel"
+    ],
+    "family": 3,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 10 pulsos."
+  },
+  {
+    "id": 10,
+    "name": "albekael",
+    "types": [
+      "normal",
+      "fire"
+    ],
+    "family": 4,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 11 pulsos."
+  },
+  {
+    "id": 11,
+    "name": "albelith",
+    "types": [
+      "normal",
+      "water"
+    ],
+    "family": 4,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 12 pulsos."
+  },
+  {
+    "id": 12,
+    "name": "albemora",
+    "types": [
+      "normal",
+      "grass"
+    ],
+    "family": 4,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 13,
+    "name": "albenari",
+    "types": [
+      "normal",
+      "electric"
+    ],
+    "family": 5,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 14,
+    "name": "albeorin",
+    "types": [
+      "normal",
+      "psychic"
+    ],
+    "family": 5,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 15,
+    "name": "albephel",
+    "types": [
+      "normal",
+      "ice"
+    ],
+    "family": 5,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 16,
+    "name": "alberiel",
+    "types": [
+      "normal",
+      "dragon"
+    ],
+    "family": 6,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 17,
+    "name": "albesuro",
+    "types": [
+      "normal",
+      "dark"
+    ],
+    "family": 6,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 18,
+    "name": "albetavi",
+    "types": [
+      "normal",
+      "fairy"
+    ],
+    "family": 6,
+    "description": "En los jardines de Albe, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 19,
+    "name": "brimcair",
+    "types": [
+      "fighting"
+    ],
+    "family": 7,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 3 pulsos."
+  },
+  {
+    "id": 20,
+    "name": "brimdal",
+    "types": [
+      "fighting",
+      "flying"
+    ],
+    "family": 7,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 4 pulsos."
+  },
+  {
+    "id": 21,
+    "name": "brimemun",
+    "types": [
+      "fighting",
+      "poison"
+    ],
+    "family": 7,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 5 pulsos."
+  },
+  {
+    "id": 22,
+    "name": "brimfiri",
+    "types": [
+      "fighting",
+      "ground"
+    ],
+    "family": 8,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 6 pulsos."
+  },
+  {
+    "id": 23,
+    "name": "brimgalo",
+    "types": [
+      "fighting",
+      "rock"
+    ],
+    "family": 8,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 7 pulsos."
+  },
+  {
+    "id": 24,
+    "name": "brimheth",
+    "types": [
+      "fighting",
+      "bug"
+    ],
+    "family": 8,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 8 pulsos."
+  },
+  {
+    "id": 25,
+    "name": "brimilun",
+    "types": [
+      "fighting",
+      "ghost"
+    ],
+    "family": 9,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 9 pulsos."
+  },
+  {
+    "id": 26,
+    "name": "brimjavi",
+    "types": [
+      "fighting",
+      "steel"
+    ],
+    "family": 9,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 10 pulsos."
+  },
+  {
+    "id": 27,
+    "name": "brimkael",
+    "types": [
+      "fighting",
+      "fire"
+    ],
+    "family": 9,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 11 pulsos."
+  },
+  {
+    "id": 28,
+    "name": "brimlith",
+    "types": [
+      "fighting",
+      "water"
+    ],
+    "family": 10,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 12 pulsos."
+  },
+  {
+    "id": 29,
+    "name": "brimmora",
+    "types": [
+      "fighting",
+      "grass"
+    ],
+    "family": 10,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 30,
+    "name": "brimnari",
+    "types": [
+      "fighting",
+      "electric"
+    ],
+    "family": 10,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 31,
+    "name": "brimorin",
+    "types": [
+      "fighting",
+      "psychic"
+    ],
+    "family": 11,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 32,
+    "name": "brimphel",
+    "types": [
+      "fighting",
+      "ice"
+    ],
+    "family": 11,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 33,
+    "name": "brimriel",
+    "types": [
+      "fighting",
+      "dragon"
+    ],
+    "family": 11,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 34,
+    "name": "brimsuro",
+    "types": [
+      "fighting",
+      "dark"
+    ],
+    "family": 12,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 35,
+    "name": "brimtavi",
+    "types": [
+      "fighting",
+      "fairy"
+    ],
+    "family": 12,
+    "description": "En los jardines de Brim, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 36,
+    "name": "corudal",
+    "types": [
+      "flying"
+    ],
+    "family": 12,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 4 pulsos."
+  },
+  {
+    "id": 37,
+    "name": "coruemun",
+    "types": [
+      "flying",
+      "poison"
+    ],
+    "family": 13,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 5 pulsos."
+  },
+  {
+    "id": 38,
+    "name": "corufiri",
+    "types": [
+      "flying",
+      "ground"
+    ],
+    "family": 13,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 6 pulsos."
+  },
+  {
+    "id": 39,
+    "name": "corugalo",
+    "types": [
+      "flying",
+      "rock"
+    ],
+    "family": 13,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 7 pulsos."
+  },
+  {
+    "id": 40,
+    "name": "coruheth",
+    "types": [
+      "flying",
+      "bug"
+    ],
+    "family": 14,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 8 pulsos."
+  },
+  {
+    "id": 41,
+    "name": "coruilun",
+    "types": [
+      "flying",
+      "ghost"
+    ],
+    "family": 14,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 9 pulsos."
+  },
+  {
+    "id": 42,
+    "name": "corujavi",
+    "types": [
+      "flying",
+      "steel"
+    ],
+    "family": 14,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 10 pulsos."
+  },
+  {
+    "id": 43,
+    "name": "corukael",
+    "types": [
+      "flying",
+      "fire"
+    ],
+    "family": 15,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 11 pulsos."
+  },
+  {
+    "id": 44,
+    "name": "corulith",
+    "types": [
+      "flying",
+      "water"
+    ],
+    "family": 15,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 12 pulsos."
+  },
+  {
+    "id": 45,
+    "name": "corumora",
+    "types": [
+      "flying",
+      "grass"
+    ],
+    "family": 15,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 46,
+    "name": "corunari",
+    "types": [
+      "flying",
+      "electric"
+    ],
+    "family": 16,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 47,
+    "name": "coruorin",
+    "types": [
+      "flying",
+      "psychic"
+    ],
+    "family": 16,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 48,
+    "name": "coruphel",
+    "types": [
+      "flying",
+      "ice"
+    ],
+    "family": 16,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 49,
+    "name": "coruriel",
+    "types": [
+      "flying",
+      "dragon"
+    ],
+    "family": 17,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 50,
+    "name": "corusuro",
+    "types": [
+      "flying",
+      "dark"
+    ],
+    "family": 17,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 51,
+    "name": "corutavi",
+    "types": [
+      "flying",
+      "fairy"
+    ],
+    "family": 17,
+    "description": "En los jardines de Coru, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 52,
+    "name": "drelemun",
+    "types": [
+      "poison"
+    ],
+    "family": 18,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 5 pulsos."
+  },
+  {
+    "id": 53,
+    "name": "drelfiri",
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "family": 18,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 6 pulsos."
+  },
+  {
+    "id": 54,
+    "name": "drelgalo",
+    "types": [
+      "poison",
+      "rock"
+    ],
+    "family": 18,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 7 pulsos."
+  },
+  {
+    "id": 55,
+    "name": "drelheth",
+    "types": [
+      "poison",
+      "bug"
+    ],
+    "family": 19,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 8 pulsos."
+  },
+  {
+    "id": 56,
+    "name": "drelilun",
+    "types": [
+      "poison",
+      "ghost"
+    ],
+    "family": 19,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 9 pulsos."
+  },
+  {
+    "id": 57,
+    "name": "dreljavi",
+    "types": [
+      "poison",
+      "steel"
+    ],
+    "family": 19,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 10 pulsos."
+  },
+  {
+    "id": 58,
+    "name": "drelkael",
+    "types": [
+      "poison",
+      "fire"
+    ],
+    "family": 20,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 11 pulsos."
+  },
+  {
+    "id": 59,
+    "name": "drellith",
+    "types": [
+      "poison",
+      "water"
+    ],
+    "family": 20,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 12 pulsos."
+  },
+  {
+    "id": 60,
+    "name": "drelmora",
+    "types": [
+      "poison",
+      "grass"
+    ],
+    "family": 20,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 61,
+    "name": "drelnari",
+    "types": [
+      "poison",
+      "electric"
+    ],
+    "family": 21,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 62,
+    "name": "drelorin",
+    "types": [
+      "poison",
+      "psychic"
+    ],
+    "family": 21,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 63,
+    "name": "drelphel",
+    "types": [
+      "poison",
+      "ice"
+    ],
+    "family": 21,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 64,
+    "name": "drelriel",
+    "types": [
+      "poison",
+      "dragon"
+    ],
+    "family": 22,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 65,
+    "name": "drelsuro",
+    "types": [
+      "poison",
+      "dark"
+    ],
+    "family": 22,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 66,
+    "name": "dreltavi",
+    "types": [
+      "poison",
+      "fairy"
+    ],
+    "family": 22,
+    "description": "En los jardines de Drel, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 67,
+    "name": "envofiri",
+    "types": [
+      "ground"
+    ],
+    "family": 23,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 6 pulsos."
+  },
+  {
+    "id": 68,
+    "name": "envogalo",
+    "types": [
+      "ground",
+      "rock"
+    ],
+    "family": 23,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 7 pulsos."
+  },
+  {
+    "id": 69,
+    "name": "envoheth",
+    "types": [
+      "ground",
+      "bug"
+    ],
+    "family": 23,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 8 pulsos."
+  },
+  {
+    "id": 70,
+    "name": "envoilun",
+    "types": [
+      "ground",
+      "ghost"
+    ],
+    "family": 24,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 9 pulsos."
+  },
+  {
+    "id": 71,
+    "name": "envojavi",
+    "types": [
+      "ground",
+      "steel"
+    ],
+    "family": 24,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 10 pulsos."
+  },
+  {
+    "id": 72,
+    "name": "envokael",
+    "types": [
+      "ground",
+      "fire"
+    ],
+    "family": 24,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 11 pulsos."
+  },
+  {
+    "id": 73,
+    "name": "envolith",
+    "types": [
+      "ground",
+      "water"
+    ],
+    "family": 25,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 12 pulsos."
+  },
+  {
+    "id": 74,
+    "name": "envomora",
+    "types": [
+      "ground",
+      "grass"
+    ],
+    "family": 25,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 75,
+    "name": "envonari",
+    "types": [
+      "ground",
+      "electric"
+    ],
+    "family": 25,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 76,
+    "name": "envoorin",
+    "types": [
+      "ground",
+      "psychic"
+    ],
+    "family": 26,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 77,
+    "name": "envophel",
+    "types": [
+      "ground",
+      "ice"
+    ],
+    "family": 26,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 78,
+    "name": "envoriel",
+    "types": [
+      "ground",
+      "dragon"
+    ],
+    "family": 26,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 79,
+    "name": "envosuro",
+    "types": [
+      "ground",
+      "dark"
+    ],
+    "family": 27,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 80,
+    "name": "envotavi",
+    "types": [
+      "ground",
+      "fairy"
+    ],
+    "family": 27,
+    "description": "En los jardines de Envo, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 81,
+    "name": "falugalo",
+    "types": [
+      "rock"
+    ],
+    "family": 27,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 7 pulsos."
+  },
+  {
+    "id": 82,
+    "name": "faluheth",
+    "types": [
+      "rock",
+      "bug"
+    ],
+    "family": 28,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 8 pulsos."
+  },
+  {
+    "id": 83,
+    "name": "faluilun",
+    "types": [
+      "rock",
+      "ghost"
+    ],
+    "family": 28,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 9 pulsos."
+  },
+  {
+    "id": 84,
+    "name": "falujavi",
+    "types": [
+      "rock",
+      "steel"
+    ],
+    "family": 28,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 10 pulsos."
+  },
+  {
+    "id": 85,
+    "name": "falukael",
+    "types": [
+      "rock",
+      "fire"
+    ],
+    "family": 29,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 11 pulsos."
+  },
+  {
+    "id": 86,
+    "name": "falulith",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "family": 29,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 12 pulsos."
+  },
+  {
+    "id": 87,
+    "name": "falumora",
+    "types": [
+      "rock",
+      "grass"
+    ],
+    "family": 29,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 88,
+    "name": "falunari",
+    "types": [
+      "rock",
+      "electric"
+    ],
+    "family": 30,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 89,
+    "name": "faluorin",
+    "types": [
+      "rock",
+      "psychic"
+    ],
+    "family": 30,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 90,
+    "name": "faluphel",
+    "types": [
+      "rock",
+      "ice"
+    ],
+    "family": 30,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 91,
+    "name": "faluriel",
+    "types": [
+      "rock",
+      "dragon"
+    ],
+    "family": 31,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 92,
+    "name": "falusuro",
+    "types": [
+      "rock",
+      "dark"
+    ],
+    "family": 31,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 93,
+    "name": "falutavi",
+    "types": [
+      "rock",
+      "fairy"
+    ],
+    "family": 31,
+    "description": "En los jardines de Falu, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 94,
+    "name": "gaviheth",
+    "types": [
+      "bug"
+    ],
+    "family": 32,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 8 pulsos."
+  },
+  {
+    "id": 95,
+    "name": "gaviilun",
+    "types": [
+      "bug",
+      "ghost"
+    ],
+    "family": 32,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 9 pulsos."
+  },
+  {
+    "id": 96,
+    "name": "gavijavi",
+    "types": [
+      "bug",
+      "steel"
+    ],
+    "family": 32,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 10 pulsos."
+  },
+  {
+    "id": 97,
+    "name": "gavikael",
+    "types": [
+      "bug",
+      "fire"
+    ],
+    "family": 33,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 11 pulsos."
+  },
+  {
+    "id": 98,
+    "name": "gavilith",
+    "types": [
+      "bug",
+      "water"
+    ],
+    "family": 33,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 12 pulsos."
+  },
+  {
+    "id": 99,
+    "name": "gavimora",
+    "types": [
+      "bug",
+      "grass"
+    ],
+    "family": 33,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 100,
+    "name": "gavinari",
+    "types": [
+      "bug",
+      "electric"
+    ],
+    "family": 34,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 101,
+    "name": "gaviorin",
+    "types": [
+      "bug",
+      "psychic"
+    ],
+    "family": 34,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 102,
+    "name": "gaviphel",
+    "types": [
+      "bug",
+      "ice"
+    ],
+    "family": 34,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 103,
+    "name": "gaviriel",
+    "types": [
+      "bug",
+      "dragon"
+    ],
+    "family": 35,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 104,
+    "name": "gavisuro",
+    "types": [
+      "bug",
+      "dark"
+    ],
+    "family": 35,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 105,
+    "name": "gavitavi",
+    "types": [
+      "bug",
+      "fairy"
+    ],
+    "family": 35,
+    "description": "En los jardines de Gavi, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 106,
+    "name": "helioilun",
+    "types": [
+      "ghost"
+    ],
+    "family": 36,
+    "description": "En los jardines de Helio, reconoce a su grupo por un trino de 9 pulsos."
+  },
+  {
+    "id": 107,
+    "name": "heliojavi",
+    "types": [
+      "ghost",
+      "steel"
+    ],
+    "family": 36,
+    "description": "En los jardines de Helio, reconoce a su grupo por un trino de 10 pulsos."
+  },
+  {
+    "id": 108,
+    "name": "heliokael",
+    "types": [
+      "ghost",
+      "fire"
+    ],
+    "family": 36,
+    "description": "En los jardines de Helio, reconoce a su grupo por un trino de 11 pulsos."
+  },
+  {
+    "id": 109,
+    "name": "heliolith",
+    "types": [
+      "ghost",
+      "water"
+    ],
+    "family": 37,
+    "description": "En los jardines de Helio, reconoce a su grupo por un trino de 12 pulsos."
+  },
+  {
+    "id": 110,
+    "name": "heliomora",
+    "types": [
+      "ghost",
+      "grass"
+    ],
+    "family": 37,
+    "description": "En los jardines de Helio, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 111,
+    "name": "helionari",
+    "types": [
+      "ghost",
+      "electric"
+    ],
+    "family": 37,
+    "description": "En los jardines de Helio, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 112,
+    "name": "helioorin",
+    "types": [
+      "ghost",
+      "psychic"
+    ],
+    "family": 38,
+    "description": "En los jardines de Helio, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 113,
+    "name": "heliophel",
+    "types": [
+      "ghost",
+      "ice"
+    ],
+    "family": 38,
+    "description": "En los jardines de Helio, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 114,
+    "name": "helioriel",
+    "types": [
+      "ghost",
+      "dragon"
+    ],
+    "family": 38,
+    "description": "En los jardines de Helio, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 115,
+    "name": "heliosuro",
+    "types": [
+      "ghost",
+      "dark"
+    ],
+    "family": 39,
+    "description": "En los jardines de Helio, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 116,
+    "name": "heliotavi",
+    "types": [
+      "ghost",
+      "fairy"
+    ],
+    "family": 39,
+    "description": "En los jardines de Helio, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 117,
+    "name": "iscajavi",
+    "types": [
+      "steel"
+    ],
+    "family": 39,
+    "description": "En los jardines de Isca, reconoce a su grupo por un trino de 10 pulsos."
+  },
+  {
+    "id": 118,
+    "name": "iscakael",
+    "types": [
+      "steel",
+      "fire"
+    ],
+    "family": 40,
+    "description": "En los jardines de Isca, reconoce a su grupo por un trino de 11 pulsos."
+  },
+  {
+    "id": 119,
+    "name": "iscalith",
+    "types": [
+      "steel",
+      "water"
+    ],
+    "family": 40,
+    "description": "En los jardines de Isca, reconoce a su grupo por un trino de 12 pulsos."
+  },
+  {
+    "id": 120,
+    "name": "iscamora",
+    "types": [
+      "steel",
+      "grass"
+    ],
+    "family": 40,
+    "description": "En los jardines de Isca, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 121,
+    "name": "iscanari",
+    "types": [
+      "steel",
+      "electric"
+    ],
+    "family": 41,
+    "description": "En los jardines de Isca, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 122,
+    "name": "iscaorin",
+    "types": [
+      "steel",
+      "psychic"
+    ],
+    "family": 41,
+    "description": "En los jardines de Isca, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 123,
+    "name": "iscaphel",
+    "types": [
+      "steel",
+      "ice"
+    ],
+    "family": 41,
+    "description": "En los jardines de Isca, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 124,
+    "name": "iscariel",
+    "types": [
+      "steel",
+      "dragon"
+    ],
+    "family": 42,
+    "description": "En los jardines de Isca, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 125,
+    "name": "iscasuro",
+    "types": [
+      "steel",
+      "dark"
+    ],
+    "family": 42,
+    "description": "En los jardines de Isca, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 126,
+    "name": "iscatavi",
+    "types": [
+      "steel",
+      "fairy"
+    ],
+    "family": 42,
+    "description": "En los jardines de Isca, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 127,
+    "name": "junokael",
+    "types": [
+      "fire"
+    ],
+    "family": 43,
+    "description": "En los jardines de Juno, reconoce a su grupo por un trino de 11 pulsos."
+  },
+  {
+    "id": 128,
+    "name": "junolith",
+    "types": [
+      "fire",
+      "water"
+    ],
+    "family": 43,
+    "description": "En los jardines de Juno, reconoce a su grupo por un trino de 12 pulsos."
+  },
+  {
+    "id": 129,
+    "name": "junomora",
+    "types": [
+      "fire",
+      "grass"
+    ],
+    "family": 43,
+    "description": "En los jardines de Juno, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 130,
+    "name": "junonari",
+    "types": [
+      "fire",
+      "electric"
+    ],
+    "family": 44,
+    "description": "En los jardines de Juno, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 131,
+    "name": "junoorin",
+    "types": [
+      "fire",
+      "psychic"
+    ],
+    "family": 44,
+    "description": "En los jardines de Juno, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 132,
+    "name": "junophel",
+    "types": [
+      "fire",
+      "ice"
+    ],
+    "family": 44,
+    "description": "En los jardines de Juno, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 133,
+    "name": "junoriel",
+    "types": [
+      "fire",
+      "dragon"
+    ],
+    "family": 45,
+    "description": "En los jardines de Juno, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 134,
+    "name": "junosuro",
+    "types": [
+      "fire",
+      "dark"
+    ],
+    "family": 45,
+    "description": "En los jardines de Juno, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 135,
+    "name": "junotavi",
+    "types": [
+      "fire",
+      "fairy"
+    ],
+    "family": 45,
+    "description": "En los jardines de Juno, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 136,
+    "name": "kelolith",
+    "types": [
+      "water"
+    ],
+    "family": 46,
+    "description": "En los jardines de Kelo, reconoce a su grupo por un trino de 12 pulsos."
+  },
+  {
+    "id": 137,
+    "name": "kelomora",
+    "types": [
+      "water",
+      "grass"
+    ],
+    "family": 46,
+    "description": "En los jardines de Kelo, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 138,
+    "name": "kelonari",
+    "types": [
+      "water",
+      "electric"
+    ],
+    "family": 46,
+    "description": "En los jardines de Kelo, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 139,
+    "name": "keloorin",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "family": 47,
+    "description": "En los jardines de Kelo, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 140,
+    "name": "kelophel",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "family": 47,
+    "description": "En los jardines de Kelo, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 141,
+    "name": "keloriel",
+    "types": [
+      "water",
+      "dragon"
+    ],
+    "family": 47,
+    "description": "En los jardines de Kelo, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 142,
+    "name": "kelosuro",
+    "types": [
+      "water",
+      "dark"
+    ],
+    "family": 48,
+    "description": "En los jardines de Kelo, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 143,
+    "name": "kelotavi",
+    "types": [
+      "water",
+      "fairy"
+    ],
+    "family": 48,
+    "description": "En los jardines de Kelo, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 144,
+    "name": "lumomora",
+    "types": [
+      "grass"
+    ],
+    "family": 48,
+    "description": "En los jardines de Lumo, reconoce a su grupo por un trino de 13 pulsos."
+  },
+  {
+    "id": 145,
+    "name": "lumonari",
+    "types": [
+      "grass",
+      "electric"
+    ],
+    "family": 49,
+    "description": "En los jardines de Lumo, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 146,
+    "name": "lumoorin",
+    "types": [
+      "grass",
+      "psychic"
+    ],
+    "family": 49,
+    "description": "En los jardines de Lumo, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 147,
+    "name": "lumophel",
+    "types": [
+      "grass",
+      "ice"
+    ],
+    "family": 49,
+    "description": "En los jardines de Lumo, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 148,
+    "name": "lumoriel",
+    "types": [
+      "grass",
+      "dragon"
+    ],
+    "family": 50,
+    "description": "En los jardines de Lumo, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 149,
+    "name": "lumosuro",
+    "types": [
+      "grass",
+      "dark"
+    ],
+    "family": 50,
+    "description": "En los jardines de Lumo, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 150,
+    "name": "lumotavi",
+    "types": [
+      "grass",
+      "fairy"
+    ],
+    "family": 50,
+    "description": "En los jardines de Lumo, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 151,
+    "name": "mirenari",
+    "types": [
+      "electric"
+    ],
+    "family": 51,
+    "description": "En los jardines de Mire, reconoce a su grupo por un trino de 14 pulsos."
+  },
+  {
+    "id": 152,
+    "name": "mireorin",
+    "types": [
+      "electric",
+      "psychic"
+    ],
+    "family": 51,
+    "description": "En los jardines de Mire, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 153,
+    "name": "mirephel",
+    "types": [
+      "electric",
+      "ice"
+    ],
+    "family": 51,
+    "description": "En los jardines de Mire, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 154,
+    "name": "mireriel",
+    "types": [
+      "electric",
+      "dragon"
+    ],
+    "family": 52,
+    "description": "En los jardines de Mire, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 155,
+    "name": "miresuro",
+    "types": [
+      "electric",
+      "dark"
+    ],
+    "family": 52,
+    "description": "En los jardines de Mire, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 156,
+    "name": "miretavi",
+    "types": [
+      "electric",
+      "fairy"
+    ],
+    "family": 52,
+    "description": "En los jardines de Mire, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 157,
+    "name": "nevoorin",
+    "types": [
+      "psychic"
+    ],
+    "family": 53,
+    "description": "En los jardines de Nevo, reconoce a su grupo por un trino de 15 pulsos."
+  },
+  {
+    "id": 158,
+    "name": "nevophel",
+    "types": [
+      "psychic",
+      "ice"
+    ],
+    "family": 53,
+    "description": "En los jardines de Nevo, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 159,
+    "name": "nevoriel",
+    "types": [
+      "psychic",
+      "dragon"
+    ],
+    "family": 53,
+    "description": "En los jardines de Nevo, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 160,
+    "name": "nevosuro",
+    "types": [
+      "psychic",
+      "dark"
+    ],
+    "family": 54,
+    "description": "En los jardines de Nevo, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 161,
+    "name": "nevotavi",
+    "types": [
+      "psychic",
+      "fairy"
+    ],
+    "family": 54,
+    "description": "En los jardines de Nevo, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 162,
+    "name": "orliphel",
+    "types": [
+      "ice"
+    ],
+    "family": 54,
+    "description": "En los jardines de Orli, reconoce a su grupo por un trino de 16 pulsos."
+  },
+  {
+    "id": 163,
+    "name": "orliriel",
+    "types": [
+      "ice",
+      "dragon"
+    ],
+    "family": 55,
+    "description": "En los jardines de Orli, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 164,
+    "name": "orlisuro",
+    "types": [
+      "ice",
+      "dark"
+    ],
+    "family": 55,
+    "description": "En los jardines de Orli, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 165,
+    "name": "orlitavi",
+    "types": [
+      "ice",
+      "fairy"
+    ],
+    "family": 55,
+    "description": "En los jardines de Orli, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 166,
+    "name": "praeriel",
+    "types": [
+      "dragon"
+    ],
+    "family": 56,
+    "description": "En los jardines de Prae, reconoce a su grupo por un trino de 17 pulsos."
+  },
+  {
+    "id": 167,
+    "name": "praesuro",
+    "types": [
+      "dragon",
+      "dark"
+    ],
+    "family": 56,
+    "description": "En los jardines de Prae, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 168,
+    "name": "praetavi",
+    "types": [
+      "dragon",
+      "fairy"
+    ],
+    "family": 56,
+    "description": "En los jardines de Prae, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 169,
+    "name": "quirasuro",
+    "types": [
+      "dark"
+    ],
+    "family": 57,
+    "description": "En los jardines de Quira, reconoce a su grupo por un trino de 18 pulsos."
+  },
+  {
+    "id": 170,
+    "name": "quiratavi",
+    "types": [
+      "dark",
+      "fairy"
+    ],
+    "family": 57,
+    "description": "En los jardines de Quira, reconoce a su grupo por un trino de 19 pulsos."
+  },
+  {
+    "id": 171,
+    "name": "rumitavi",
+    "types": [
+      "fairy"
+    ],
+    "family": 57,
+    "description": "En los jardines de Rumi, reconoce a su grupo por un trino de 19 pulsos."
+  }
+]

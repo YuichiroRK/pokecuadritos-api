@@ -1,0 +1,6 @@
+tunnel: REEMPLAZAR_UUID
+credentials-file: /etc/cloudflared/REEMPLAZAR_UUID.json
+ingress:
+  - hostname: api.tudominio.com
+    service: http://127.0.0.1:8000
+  - service: http_status:404

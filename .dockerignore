@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!main.py
+!requirements.txt
+!catalog.sqlite
+!assets/
+!assets/**

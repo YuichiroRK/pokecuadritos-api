@@ -1,0 +1,6 @@
+-r requirements.txt
+Pillow==11.3.0
+soundfile==0.13.1
+numpy==2.2.6
+pytest==8.4.1
+httpx==0.28.1
